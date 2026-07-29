@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小沙的daydayup</title>
+<!-- Apple Touch Icon - 绿色花朵图标 -->
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<!-- iOS Safari 全屏模式 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="小沙的daydayup">
+<style>
+  :root {
+    --mint: #6ec6c6;
+    --mint-light: #a8e6e6;
+    --mint-pale: #e0f7f7;
+    --sky: #7ec8e3;
+    --sky-light: #b8e0f0;
+    --sky-pale: #e8f6fc;
+    --sun: #fdd835;
+    --sun-light: #ffe9a8;
+    --leaf: #81c784;
+    --leaf-light: #c8e6c9;
+    --leaf-dark: #4caf50;
+    --flower-pink: #f8bbd0;
+    --flower-purple: #ce93d8;
+    --flower-orange: #ffab91;
+    --flower-blue: #90caf9;
+    --text-dark: #2d5a5a;
+    --text-medium: #4a7a7a;
+    --text-light: #7aa0a0;
+    --white: #ffffff;
+    --shadow: 0 2px 12px rgba(110, 198, 198, 0.15);
+    --shadow-hover: 0 4px 20px rgba(110, 198, 198, 0.25);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(135deg, #e0f7f7 0%, #e8f6fc 50%, #f0fff4 100%);
+    min-height: 100vh;
+    color: var(--text-dark);
+    line-height: 1.6;
+  }
+
+  /* === 顶部标题栏 === */
+  header {
+    background: linear-gradient(135deg, var(--mint) 0%, var(--sky) 100%);
+    color: white;
+    padding: 10px 20px;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  header .title-area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  header h1 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    white-space: nowrap;
+  }
+
+  header .sunflower {
+    font-size: 1.4rem;
+    animation: sway 3s ease-in-out infinite;
+  }
+
+  @keyframes sway {
+    0%, 100% { transform: rotate(-8deg); }
+    50% { transform: rotate(8deg); }
+  }
+
+  header .stats {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .stat-card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(6px);
+    border-radius: 20px;
+    padding: 3px 12px;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  .stat-card .num {
+    font-size: 1rem;
+    font-weight: 700;
+    display: inline;
+  }
+
+  .stat-card .label {
+    font-size: 0.65rem;
+    opacity: 0.85;
+    display: inline;
+  }
+
+  @media (max-width: 600px) {
+    header { flex-direction: column; align-items: flex-start; padding: 8px 14px; }
+    header h1 { font-size: 1rem; }
+    header .stats { width: 100%; justify-content: flex-start; }
+    .stat-card { padding: 2px 8px; }
+    .stat-card .num { font-size: 0.9rem; }
+  }
+
+  /* === 主体布局 === */
+  .main-container {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: flex-start;
+  }
+
+  /* === 左侧导航栏 === */
+  .sidebar {
+    width: 180px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .sidebar-tab {
+    padding: 14px 12px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: all 0.25s;
+    background: white;
+    color: var(--text-medium);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    width: 100%;
+    position: relative;
+  }
+
+  .sidebar-tab .tab-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+
+  .sidebar-tab .tab-name {
+    font-size: 0.82rem;
+    flex: 1;
+  }
+
+  .sidebar-tab .tab-badge {
+    background: var(--sun);
+    color: white;
+    font-size: 0.62rem;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 1px 6px;
+    min-width: 16px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .sidebar-tab:hover {
+    transform: translateX(3px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .sidebar-tab.active {
+    color: white;
+    transform: translateX(3px);
+  }
+
+  .sidebar-tab[data-section="plan"].active { background: var(--mint); }
+  .sidebar-tab[data-section="garden"].active { background: var(--leaf-dark); }
+  .sidebar-tab[data-section="progress"].active { background: var(--sky); }
+  .sidebar-tab[data-section="exam"].active { background: var(--sun); color: #5d4037; }
+
+  /* === 右侧内容区 === */
+  .content-area {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* === 版块内容容器 === */
+  .section-content {
+    display: none;
+    animation: fadeIn 0.3s ease;
+  }
+
+  .section-content.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* === 移动端：保持左右双栏 === */
+  @media (max-width: 768px) {
+    .main-container { padding: 8px; gap: 8px; }
+    .sidebar { width: 88px; top: 56px; gap: 6px; }
+    .sidebar-tab { padding: 10px 6px; flex-direction: column; text-align: center; gap: 2px; }
+    .sidebar-tab .tab-icon { font-size: 1.1rem; }
+    .sidebar-tab .tab-name { font-size: 0.68rem; }
+    .content-area { flex: 1; min-width: 0; }
+  }
+
+  /* === 阶段标签 === */
+  .phase-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+
+  .phase-tab {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.25s;
+    background: white;
+    color: var(--text-medium);
+    box-shadow: var(--shadow);
+  }
+
+  .phase-tab:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .phase-tab.active {
+    background: var(--mint);
+    color: white;
+  }
+
+  .phase-tab.completed-phase {
+    background: var(--leaf-light);
+    color: var(--leaf-dark);
+  }
+
+  /* === 日期卡片 === */
+  .day-card {
+    background: white;
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.3s;
+    border-left: 4px solid var(--mint);
+  }
+
+  .day-card:hover {
+    box-shadow: var(--shadow-hover);
+  }
+
+  .day-card.phase-1 { border-left-color: var(--mint); }
+  .day-card.phase-2 { border-left-color: var(--sun); }
+  .day-card.phase-3 { border-left-color: var(--sky); }
+  .day-card.phase-4 { border-left-color: var(--sun); }
+  .day-card.phase-5 { border-left-color: var(--leaf); }
+
+  .day-card.all-done {
+    background: linear-gradient(135deg, #f1f8f4 0%, #e8f6fc 100%);
+  }
+
+  .day-header {
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .day-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .day-date {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+  }
+
+  .day-num {
+    background: var(--mint-pale);
+    color: var(--mint);
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .day-phase-tag {
+    font-size: 0.7rem;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+
+  .phase-1 .day-phase-tag { background: var(--mint-pale); color: var(--mint); }
+  .phase-2 .day-phase-tag { background: var(--sun-light); color: #b8860b; }
+  .phase-3 .day-phase-tag { background: var(--sky-pale); color: var(--sky); }
+  .phase-4 .day-phase-tag { background: var(--sun-light); color: #b8860b; }
+  .phase-5 .day-phase-tag { background: var(--leaf-light); color: var(--leaf-dark); }
+
+  .day-progress {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: var(--text-light);
+  }
+
+  .day-toggle {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    transition: transform 0.3s;
+  }
+
+  .day-card.expanded .day-toggle {
+    transform: rotate(90deg);
+  }
+
+  .day-tasks {
+    display: none;
+    padding: 0 18px 14px;
+  }
+
+  .day-card.expanded .day-tasks {
+    display: block;
+  }
+
+  /* === 任务项 === */
+  .task-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    margin-bottom: 4px;
+    transition: background 0.2s;
+    position: relative;
+  }
+
+  .task-item:hover {
+    background: var(--mint-pale);
+  }
+
+  .task-checkbox {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--mint);
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    transition: all 0.25s;
+  }
+
+  .task-checkbox:hover {
+    background: var(--mint-pale);
+  }
+
+  .task-item.done .task-checkbox {
+    background: var(--leaf-dark);
+    border-color: var(--leaf-dark);
+  }
+
+  .task-item.done .task-checkbox::after {
+    content: '✓';
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .task-item.done .task-text {
+    text-decoration: line-through;
+    color: var(--text-light);
+  }
+
+  .task-text {
+    flex: 1;
+    font-size: 0.88rem;
+    color: var(--text-dark);
+    line-height: 1.5;
+  }
+
+  .task-text .task-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    padding: 1px 7px;
+    border-radius: 8px;
+    margin-left: 4px;
+    background: var(--mint-pale);
+    color: var(--mint);
+    font-weight: 600;
+  }
+
+  .task-delete {
+    opacity: 0;
+    background: none;
+    border: none;
+    color: #e57373;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 2px 4px;
+    transition: opacity 0.2s;
+    flex-shrink: 0;
+  }
+
+  .task-item:hover .task-delete {
+    opacity: 1;
+  }
+
+  .add-task-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: none;
+    border: 2px dashed var(--mint);
+    color: var(--mint);
+    padding: 5px 14px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 0.8rem;
+    margin-top: 4px;
+    transition: all 0.2s;
+  }
+
+  .add-task-btn:hover {
+    background: var(--mint-pale);
+  }
+
+  .add-task-input {
+    width: 100%;
+    border: 2px solid var(--mint);
+    border-radius: var(--radius-sm);
+    padding: 6px 10px;
+    font-size: 0.85rem;
+    margin-top: 4px;
+    outline: none;
+    font-family: inherit;
+  }
+
+  .add-task-input:focus {
+    border-color: var(--sky);
+    box-shadow: 0 0 0 3px var(--sky-pale);
+  }
+
+  .add-task-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 4px;
+  }
+
+  .add-task-actions button {
+    padding: 4px 12px;
+    border-radius: var(--radius-sm);
+    border: none;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .btn-confirm {
+    background: var(--mint);
+    color: white;
+  }
+
+  .btn-cancel {
+    background: #eee;
+    color: #999;
+  }
+
+  /* === 通用面板 === */
+  .garden-panel {
+    background: white;
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 16px;
+  }
+
+  .garden-panel h2 {
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* === 花园网格 === */
+  .garden-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 10px;
+    min-height: 240px;
+    background: linear-gradient(180deg, #e8f6fc 0%, #f1f8e9 100%);
+    border-radius: var(--radius-sm);
+    padding: 20px 14px;
+  }
+
+  .flower-slot {
+    text-align: center;
+    font-size: 1.8rem;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+  }
+
+  .flower-slot.has-flower {
+    animation: bloom 0.6s ease-out;
+  }
+
+  @keyframes bloom {
+    0% { transform: scale(0) rotate(-180deg); opacity: 0; }
+    60% { transform: scale(1.2) rotate(10deg); }
+    100% { transform: scale(1) rotate(0); opacity: 1; }
+  }
+
+  .garden-stats {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-medium);
+  }
+
+  .garden-stats .flower-count {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--leaf-dark);
+  }
+
+  /* === 进度条 === */
+  .progress-bar-container {
+    background: var(--mint-pale);
+    border-radius: 20px;
+    height: 12px;
+    overflow: hidden;
+    margin-top: 8px;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--leaf) 0%, var(--mint) 100%);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+  }
+
+  .overall-progress {
+    margin-bottom: 8px;
+  }
+
+  .overall-progress .progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--text-medium);
+    margin-bottom: 4px;
+  }
+
+  /* === 阶段进度 === */
+  .phase-progress-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .phase-progress-item {
+    font-size: 0.82rem;
+  }
+
+  .phase-progress-item .pp-header {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-medium);
+    margin-bottom: 3px;
+  }
+
+  .phase-progress-item .pp-bar {
+    height: 8px;
+    background: var(--mint-pale);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .phase-progress-item .pp-fill {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.5s;
+  }
+
+  /* === 滚动控制 === */
+  .day-list {
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+    padding-right: 6px;
+  }
+
+  .day-list::-webkit-scrollbar {
+    width: 6px;
+  }
+  .day-list::-webkit-scrollbar-track {
+    background: var(--mint-pale);
+    border-radius: 10px;
+  }
+  .day-list::-webkit-scrollbar-thumb {
+    background: var(--mint);
+    border-radius: 10px;
+  }
+
+  /* === 今日高亮 === */
+  .day-card.today {
+    border: 2px solid var(--sun);
+    box-shadow: 0 0 0 3px var(--sun-light);
+  }
+
+  .day-card.today .day-num {
+    background: var(--sun);
+    color: white;
+  }
+
+  /* === 花朵说明 === */
+  .flower-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    font-size: 0.75rem;
+  }
+
+  .flower-legend span {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  /* === 庆祝弹窗 === */
+  .celebration {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: white;
+    border-radius: 20px;
+    padding: 30px 50px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    z-index: 1000;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .celebration.show {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .celebration .flower-big {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 10px;
+    animation: bloom 0.8s ease-out;
+  }
+
+  .celebration p {
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  .celebration .sub {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 4px;
+  }
+
+  .overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.3);
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+
+  .overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* === 考试信息卡 === */
+  .exam-info-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+
+  .exam-info-card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .exam-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  @media (max-width: 600px) {
+    .exam-info-grid { grid-template-columns: 1fr; }
+  }
+
+  .exam-info-item {
+    background: linear-gradient(135deg, var(--sky-pale) 0%, var(--mint-pale) 100%);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    font-size: 0.88rem;
+  }
+
+  .exam-info-item .ei-label {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    margin-bottom: 4px;
+  }
+
+  .exam-info-item .ei-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  .exam-info-item .ei-icon {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+  }
+
+  .exam-subjects {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+  }
+
+  .exam-subject-card {
+    flex: 1;
+    min-width: 200px;
+    background: linear-gradient(135deg, var(--mint-pale) 0%, var(--sky-pale) 100%);
+    border-radius: var(--radius);
+    padding: 18px;
+    border-left: 4px solid var(--mint);
+  }
+
+  .exam-subject-card:nth-child(2) {
+    border-left-color: var(--sky);
+  }
+
+  .exam-subject-card h3 {
+    font-size: 1rem;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+  }
+
+  .exam-subject-card .es-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--text-medium);
+    margin: 4px 0;
+  }
+
+  /* 滚动到今天按钮 */
+  .scroll-today-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--mint);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-hover);
+    z-index: 50;
+    transition: transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .scroll-today-btn:hover {
+    transform: scale(1.1);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="title-area">
+    <span class="sunflower">🌻</span>
+    <h1>小沙的daydayup</h1>
+  </div>
+  <div class="stats">
+    <div class="stat-card"><span class="num" id="stat-total">0</span><span class="label">总任务</span></div>
+    <div class="stat-card"><span class="num" id="stat-done">0</span><span class="label">已完成</span></div>
+    <div class="stat-card"><span class="num" id="stat-flowers">0</span><span class="label">🌸花朵</span></div>
+    <div class="stat-card"><span class="num" id="stat-days">0</span><span class="label">已过天数</span></div>
+  </div>
+</header>
+
+<div class="main-container">
+
+  <!-- 左侧导航栏 -->
+  <div class="sidebar" id="sidebar">
+    <button class="sidebar-tab active" data-section="plan">
+      <span class="tab-icon">📋</span>
+      <span class="tab-name">学习计划</span>
+    </button>
+    <button class="sidebar-tab" data-section="garden">
+      <span class="tab-icon">🌻</span>
+      <span class="tab-name">小沙的花园</span>
+      <span class="tab-badge" id="garden-badge" style="display:none">0</span>
+    </button>
+    <button class="sidebar-tab" data-section="progress">
+      <span class="tab-icon">📊</span>
+      <span class="tab-name">总体进度</span>
+    </button>
+    <button class="sidebar-tab" data-section="exam">
+      <span class="tab-icon">📝</span>
+      <span class="tab-name">考试信息</span>
+    </button>
+  </div>
+
+  <!-- 右侧内容区 -->
+  <div class="content-area">
+
+    <!-- 版块1：学习计划 -->
+    <div class="section-content active" id="section-plan">
+      <div class="phase-tabs" id="phase-tabs">
+        <div class="phase-tab active" data-phase="all">📋 全部</div>
+        <div class="phase-tab" data-phase="1">📖 认证通用基础</div>
+        <div class="phase-tab" data-phase="2">✏️ 科一刷题训练</div>
+        <div class="phase-tab" data-phase="3">📖 质量管理体系基础</div>
+        <div class="phase-tab" data-phase="4">✏️ 科二刷题训练</div>
+        <div class="phase-tab" data-phase="5">🏆 综合冲刺</div>
+      </div>
+      <div class="day-list" id="day-list">
+        <!-- 日期卡片由JS生成 -->
+      </div>
+    </div>
+
+    <!-- 版块2：小沙的花园 -->
+    <div class="section-content" id="section-garden">
+      <div class="garden-panel">
+        <h2>🌻 小沙的花园</h2>
+        <div class="garden-grid" id="garden-grid"></div>
+        <div class="garden-stats">
+          每完成一天全部任务，种下一朵花 🌸<br>
+          <span class="flower-count" id="flower-count">0</span> 朵花已绽放
+        </div>
+        <div class="flower-legend">
+          <span>🌷 阶段1</span>
+          <span>🌻 阶段2</span>
+          <span>🌼 阶段3</span>
+          <span>🌹 阶段4</span>
+          <span>🌸 阶段5</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 版块3：总体进度 -->
+    <div class="section-content" id="section-progress">
+      <div class="garden-panel">
+        <h2>📊 总体进度</h2>
+        <div class="overall-progress">
+          <div class="progress-label">
+            <span>整体完成度</span>
+            <span id="overall-pct">0%</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="overall-bar" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="phase-progress-list" id="phase-progress-list"></div>
+      </div>
+    </div>
+
+    <!-- 版块4：考试信息 -->
+    <div class="section-content" id="section-exam">
+      <div class="exam-info-card">
+        <h2>📝 考试信息</h2>
+        <div class="exam-info-grid">
+          <div class="exam-info-item">
+            <div class="ei-icon">📅</div>
+            <div class="ei-label">考试时间</div>
+            <div class="ei-value">2027年4月</div>
+          </div>
+          <div class="exam-info-item">
+            <div class="ei-icon">⏱️</div>
+            <div class="ei-label">考试时长</div>
+            <div class="ei-value">每科 2 小时</div>
+          </div>
+          <div class="exam-info-item">
+            <div class="ei-icon">✅</div>
+            <div class="ei-label">合格线</div>
+            <div class="ei-value">70分 / 100分</div>
+          </div>
+          <div class="exam-info-item">
+            <div class="ei-icon">🚀</div>
+            <div class="ei-label">开始日期</div>
+            <div class="ei-value">2026-07-29</div>
+          </div>
+        </div>
+        <div class="exam-subjects">
+          <div class="exam-subject-card">
+            <h3>📖 科目一：认证通用基础</h3>
+            <div class="es-row"><span>单选题</span><span>30题 × 1分 = 30分</span></div>
+            <div class="es-row"><span>多选题</span><span>20题 × 2分 = 40分</span></div>
+            <div class="es-row"><span>判断题</span><span>10题 × 1分 = 10分</span></div>
+            <div class="es-row"><span>问答题</span><span>2题 × 10分 = 20分</span></div>
+            <div class="es-row"><span>考试范围</span><span>合格评定基础 + 审核概论 + 法律法规</span></div>
+          </div>
+          <div class="exam-subject-card">
+            <h3>📖 科目二：质量管理体系基础</h3>
+            <div class="es-row"><span>单选题</span><span>30题 × 1分 = 30分</span></div>
+            <div class="es-row"><span>多选题</span><span>10题 × 2分 = 20分</span></div>
+            <div class="es-row"><span>判断题</span><span>10题 × 1分 = 10分</span></div>
+            <div class="es-row"><span>问答题</span><span>2题 × 10分 = 20分</span></div>
+            <div class="es-row"><span>案例题</span><span>4题 × 5分 = 20分</span></div>
+            <div class="es-row"><span>考试范围</span><span>GB/T 19001标准 + 方法工具 + 法律法规</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<button class="scroll-today-btn" id="scroll-today-btn" title="跳到今天">📍</button>
+
+<div class="overlay" id="overlay"></div>
+<div class="celebration" id="celebration">
+  <span class="flower-big" id="celebration-flower">🌸</span>
+  <p id="celebration-text">种花成功！</p>
+  <p class="sub" id="celebration-sub">继续保持～</p>
+</div>
+
+<script>
+// ====== 学习计划数据 ======
+// 每个阶段包含若干天，每天有若干任务
+
+const startDate = new Date(2026, 6, 29); // 2026-07-29 (月份从0开始)
+
+function addDays(date, days) {
+  const d = new Date(date);
+  d.setDate(d.getDate() + days);
+  return d;
+}
+
+function formatDate(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+function getWeekday(d) {
+  const weekdays = ['周日','周一','周二','周三','周四','周五','周六'];
+  return weekdays[d.getDay()];
+}
+
+// 阶段1：认证通用基础（约60天）
+const phase1 = [
+  { tasks: ["【合格评定基础·第一章】第一节 合格评定的本质：合格评定的活动、对象、依据、性质", "了解合格评定在国民经济中的定位、作用", "整理本节笔记，梳理核心概念框架"] },
+  { tasks: ["【合格评定基础·第一章】第二节 合格评定的作用和定位", "第三节 与合格评定概念有关的术语、定义（通用术语）", "记忆并理解关键术语，制作术语卡片"] },
+  { tasks: ["【合格评定基础·第一章】第三节 续：与选取、确定、复核、决定和证明、监督有关的术语", "第三节 续：与贸易和法规有关的术语和定义", "第四节 我国的合格评定", "回顾第一章全部内容，画思维导图"] },
+  { tasks: ["【合格评定基础·第二章】第一节 国家质量基础设施（NQI）：基本构成要素及特征", "理解NQI在国民经济中的作用、内涵及相互作用", "整理NQI笔记"] },
+  { tasks: ["【合格评定基础·第二章】第二节 我国的国家质量基础设施", "第三节 合格评定与计量：计量的概念、分类及发展", "理解计量与合格评定的关系"] },
+  { tasks: ["【合格评定基础·第二章】第四节 合格评定与标准：标准的概念、分类及发展", "理解标准与合格评定的关系", "回顾第二章，完成本章自测题"] },
+  { tasks: ["【合格评定基础·第三章】第一节 合格评定工具箱：基本概念", "合格评定工具箱中标准的功能、分类", "理解工具箱主要标准的结构及内容"] },
+  { tasks: ["【合格评定基础·第三章】第一节 续：合格评定工具箱主要标准在认证活动中的使用", "重点掌握ISO/IEC 17000系列标准核心内容", "整理工具箱标准清单"] },
+  { tasks: ["【合格评定基础·第三章】第二节 合格评定功能法：选取的内涵、特征、方法", "确定的内涵、特征、方法", "理解选取与确定的相互关系"] },
+  { tasks: ["【合格评定基础·第三章】第二节 续：复核、决定与证明各环节的内涵、特征、方法", "认证的监督的基本概念与方法", "合格评定功能法在认证过程中的应用", "画功能法流程图"] },
+  { tasks: ["【合格评定基础·第三章】第三节 合格评定技术和方法：特征及内涵", "掌握合格评定有关技术/方法在合格评定过程中的使用", "整理第三章笔记，完成本章复习"] },
+  { tasks: ["【合格评定基础·第四章】第一节 认证：认证类型（产品认证、管理体系认证、服务认证、过程认证、人员认证）及基本特征", "理解各认证类型的区别与联系"] },
+  { tasks: ["【合格评定基础·第四章】第二节 认证制度和认证方案：基本概念", "认证方案的建立和运行", "理解认证制度与认证方案的关系"] },
+  { tasks: ["【合格评定基础·第四章】第三节 认证机构：结构要求、认证原则、通用要求", "认证风险、认证的资源要求", "整理第四章笔记"] },
+  { tasks: ["【合格评定基础·第四章】第三节 续：认证过程要求", "认证机构管理体系要求", "回顾第四章，画认证流程图"] },
+  { tasks: ["【合格评定基础·第五章】第一节 检验检测概述：相关名词术语的含义及相互区别", "检验检测在合格评定过程中的具体要求"] },
+  { tasks: ["【合格评定基础·第五章】第二节 合格评定——检测：检测机构能力的通用要求", "第三节 合格评定——检验：检验机构能力的通用要求"] },
+  { tasks: ["【合格评定基础·第五章】第四节 检验检测机构的资质认定", "我国检验检测机构资质认定的要求", "回顾第五章，整理笔记"] },
+  { tasks: ["【合格评定基础·第六章】第一节 认可：认可的意义及合格评定与认可的关系", "认可与认证的关系及区别", "理解认可的概念"] },
+  { tasks: ["【合格评定基础·第六章】第二节 我国的认可制度和认可方案", "中国认可管理体系及认可制度的分类", "理解中国认可制度的建立"] },
+  { tasks: ["【合格评定基础·第六章】第三节 认可机构：认可的程序及要求", "与认可及认可机构相关的定义", "回顾第六章，完成《合格评定基础》全书复习"] },
+  { tasks: ["【合格评定基础·全书】复习第一章 概述，重做重点笔记", "复习第二章 NQI，巩固计量与标准知识"] },
+  { tasks: ["【合格评定基础·全书】复习第三章 合格评定技术，重点突破功能法", "复习工具箱标准，记忆标准编号与名称对应关系"] },
+  { tasks: ["【合格评定基础·全书】复习第四章 认证，梳理认证类型与认证机构要求", "复习第五章 检验检测，掌握资质认定要求"] },
+  { tasks: ["【合格评定基础·全书】复习第六章 认可，整理认可制度体系图", "《合格评定基础》全书自测，查漏补缺"] },
+  { tasks: ["【审核概论·第一章】第一节 概述：审核的基本概念", "第二节 审核的基本概念和分类（考纲3.2.1）", "理解审核有关的术语、审核的特征"] },
+  { tasks: ["【审核概论·第一章】第三节 审核原则（考纲3.2.1）", "第四节 认证中的审核活动", "整理第一章笔记，记忆审核原则"] },
+  { tasks: ["【审核概论·第二章】第一节 概述：审核方案与审核计划的基本概念", "第二节 建立审核方案的目标（考纲3.2.2）", "理解审核方案的建立"] },
+  { tasks: ["【审核概论·第二章】第三节 建立审核方案（考纲3.2.2）", "第四节 审核方案的实施（考纲3.2.2）", "理解审核方案的实施、评审和改进"] },
+  { tasks: ["【审核概论·第二章】第五节 审核方案监视、评审和改进", "第六节 认证机构对审核方案的管理", "回顾第二章，画审核方案管理流程图"] },
+  { tasks: ["【审核概论·第三章】第一节 概述：典型的审核流程（考纲3.2.4）", "理解审核流程与认证流程的相关性与区别"] },
+  { tasks: ["【审核概论·第三章】第二节 审核的启动：审核启动阶段包括的活动", "理解审核启动阶段的工作内容"] },
+  { tasks: ["【审核概论·第三章】第三节 审核活动的准备：审核准备阶段包括的活动", "掌握审核计划编制、检查表编写"] },
+  { tasks: ["【审核概论·第三章】第四节 审核活动的实施：审核实施阶段包括的活动", "掌握首次会议、审核证据收集、审核发现形成"] },
+  { tasks: ["【审核概论·第三章】第四节 续：末次会议、审核结论", "理解审核中的沟通与记录要求"] },
+  { tasks: ["【审核概论·第三章】第五节 审核报告的编制和分发", "第六节 审核完成与后续活动的实施", "回顾第三章，画完整审核流程图"] },
+  { tasks: ["【审核概论·第四章】第一节 概述：审核技术的基本概念（考纲3.2.3）", "第二节 审核技术：审核关键技术的核心内容"] },
+  { tasks: ["【审核概论·第四章】第二节 续：审核的基本方法", "理解抽样技术、审核证据收集技术"] },
+  { tasks: ["【审核概论·第五章】第二节 认证人员能力要求（考纲3.2.5）", "第三节 审核员能力要求", "第五节 认证人员管理"] },
+  { tasks: ["【审核概论·全书】复习第一章 审核基础知识", "复习第二章 审核方案管理", "巩固重点概念"] },
+  { tasks: ["【审核概论·全书】复习第三章 审核过程（重点章节）", "画审核全流程思维导图"] },
+  { tasks: ["【审核概论·全书】复习第四章 审核关键技术", "复习第五章 认证人员能力要求"] },
+  { tasks: ["【审核概论·全书】完成全书自测题", "整理错题，查漏补缺"] },
+  { tasks: ["【法律法规】《中华人民共和国计量法》全文学习", "理解计量法的核心条款及在认证中的应用"] },
+  { tasks: ["【法律法规】《中华人民共和国标准化法》全文学习", "理解标准化法的核心条款及在认证中的应用"] },
+  { tasks: ["【法律法规】《中华人民共和国认证认可条例》全文学习（上）", "掌握认证认可条例的核心制度"] },
+  { tasks: ["【法律法规】《中华人民共和国认证认可条例》全文学习（下）", "理解监督管理与法律责任部分"] },
+  { tasks: ["【法律法规】《认证机构管理办法》全文学习", "理解认证机构的管理要求"] },
+  { tasks: ["【法律法规】《认证证书和认证标志管理办法》全文学习", "整理五部法律法规核心条款对比表"] },
+  { tasks: ["【认证通用基础·总复习】合格评定基础 + 审核概论 综合复习", "法律法规综合复习", "整理全部知识框架图"] },
+  { tasks: ["【认证通用基础·总复习】模拟测试（一）：单选题30题", "模拟测试（一）：多选题20题 + 判断题10题"] },
+  { tasks: ["【认证通用基础·总复习】模拟测试（一）：问答题2题", "分析模拟测试错题，整理薄弱环节"] },
+  { tasks: ["【认证通用基础·总复习】模拟测试（二）：单选题30题", "模拟测试（二）：多选题20题 + 判断题10题"] },
+  { tasks: ["【认证通用基础·总复习】模拟测试（二）：问答题2题", "分析模拟测试错题，针对性强化复习"] },
+  { tasks: ["【认证通用基础·总复习】高频考点回顾", "错题本最终回顾", "调整状态，准备进入下一阶段"] },
+];
+
+// 阶段2：科一刷题训练（约10天）
+const phase2 = [
+  { tasks: ["【刷题训练·Day1】认证通用基础 单选题专项训练（50题）", "整理错题，标注知识点出处", "复习相关教材章节"] },
+  { tasks: ["【刷题训练·Day2】认证通用基础 多选题专项训练（40题）", "整理错题，分析多选题解题技巧"] },
+  { tasks: ["【刷题训练·Day3】认证通用基础 判断题专项训练（30题）", "合格评定基础概念题专项突破"] },
+  { tasks: ["【刷题训练·Day4】审核概论相关题目专项训练", "审核流程案例分析题练习"] },
+  { tasks: ["【刷题训练·Day5】法律法规相关题目专项训练", "五部法律法规对比记忆强化"] },
+  { tasks: ["【刷题训练·Day6】问答题专项训练（合格评定基础部分）", "掌握问答题答题模板与技巧"] },
+  { tasks: ["【刷题训练·Day7】问答题专项训练（审核概论部分）", "审核案例分析问答题练习"] },
+  { tasks: ["【刷题训练·Day8】全真模拟卷一（100分完整卷，2小时计时）", "对答案，分析得分情况"] },
+  { tasks: ["【刷题训练·Day9】全真模拟卷二（100分完整卷，2小时计时）", "对答案，分析得分情况"] },
+  { tasks: ["【刷题训练·Day10】错题本全面回顾", "薄弱知识点最终强化", "认证通用基础阶段总结，准备进入科二"] },
+];
+
+// 阶段3：质量管理体系基础（约70天）
+const phase3 = [
+  { tasks: ["【质量管理体系基础·导学】了解ISO 9000系列标准发展概况", "了解GB/T 19000族标准的组成与关系", "通读考试大纲，明确重点"] },
+  { tasks: ["【GB/T 19000·基础概念】理解基本概念：质量、过程、产品、服务、组织等", "理解七项质量管理原则（总览）"] },
+  { tasks: ["【GB/T 19000·质量管理原则】以顾客为关注焦点", "领导作用", "理解并记忆每项原则的含义"] },
+  { tasks: ["【GB/T 19000·质量管理原则】全员参与", "过程方法", "理解过程方法的核心思想"] },
+  { tasks: ["【GB/T 19000·质量管理原则】改进", "循证决策", "关系管理", "总结七项原则，制作记忆卡片"] },
+  { tasks: ["【GB/T 19000·术语（一）】最高管理者、组织、组织环境、相关方", "顾客、外部供方、改进、质量管理", "理解并记忆术语定义"] },
+  { tasks: ["【GB/T 19000·术语（二）】质量控制、质量改进、过程、质量管理体系实现", "程序、外包、合同、质量管理体系", "理解并记忆术语定义"] },
+  { tasks: ["【GB/T 19000·术语（三）】工作环境、质量方针、质量、要求", "法规要求、不合格、缺陷、合格", "理解并记忆术语定义"] },
+  { tasks: ["【GB/T 19000·术语（四）】设计和开发、质量目标、产品、服务", "绩效、有效性、文件、记录", "理解并记忆术语定义"] },
+  { tasks: ["【GB/T 19000·术语（五）】成文信息、验证、确认、顾客满意", "特征、能力、评审、监视", "理解并记忆术语定义"] },
+  { tasks: ["【GB/T 19000·术语（六）】测量、检验、试验、纠正", "返工、返修、放行、纠正措施", "完成全部术语复习，做术语自测"] },
+  { tasks: ["【GB/T 19001·过程方法】理解PDCA循环的内涵与应用", "理解基于风险的思维", "理解过程方法在标准中的应用"] },
+  { tasks: ["【GB/T 19001·第1-3章】范围、规范性引用文件、术语和定义", "理解标准适用范围", "通读标准前言与引言"] },
+  { tasks: ["【GB/T 19001·第4章】组织环境：4.1理解组织及其环境", "4.2理解相关方的需求和期望", "4.3确定质量管理体系的范围"] },
+  { tasks: ["【GB/T 19001·第4章】4.4质量管理体系及其过程", "掌握过程方法在第4章中的应用", "整理第4章笔记，理解组织环境要求"] },
+  { tasks: ["【GB/T 19001·第5章】5.1领导作用和承诺", "5.2方针：制定质量方针的要求"] },
+  { tasks: ["【GB/T 19001·第5章】5.3组织的角色、职责和权限", "整理第5章笔记", "理解最高管理者在QMS中的职责"] },
+  { tasks: ["【GB/T 19001·第6章】6.1应对风险和机遇的措施", "理解基于风险的思维在第6章中的体现"] },
+  { tasks: ["【GB/T 19001·第6章】6.2质量目标及其实现的策划", "6.3变更的策划", "整理第6章笔记"] },
+  { tasks: ["【GB/T 19001·第7章】7.1资源（总则）", "7.1.2人员、7.1.3基础设施", "7.1.4过程运行环境"] },
+  { tasks: ["【GB/T 19001·第7章】7.1.5监视和测量资源", "7.1.6组织的知识", "理解资源的全面管理要求"] },
+  { tasks: ["【GB/T 19001·第7章】7.5成文信息：7.5.1总则、7.5.2创建和更新", "7.5.3成文信息的控制", "整理第7章笔记"] },
+  { tasks: ["【GB/T 19001·第8章】8.1运行的策划和控制", "8.2产品和服务的要求"] },
+  { tasks: ["【GB/T 19001·第8章】8.3产品和服务的设计和开发（上）", "8.3.1总则、8.3.2设计和开发策划"] },
+  { tasks: ["【GB/T 19001·第8章】8.3产品和服务的设计和开发（下）", "8.3.3输入、8.3.4控制、8.3.5输出、8.3.6变更", "理解设计开发全流程要求"] },
+  { tasks: ["【GB/T 19001·第8章】8.4外部提供过程、产品和服务的控制", "理解外部供方管理要求"] },
+  { tasks: ["【GB/T 19001·第8章】8.5生产和服务的提供（上）", "8.5.1控制、8.5.2标识和可追溯性"] },
+  { tasks: ["【GB/T 19001·第8章】8.5生产和服务的提供（下）", "8.5.3顾客或外部供方的财产", "8.5.4防护、8.5.5交付后的活动、8.5.6更改控制"] },
+  { tasks: ["【GB/T 19001·第8章】8.6产品和服务的放行", "8.7不合格输出的控制", "整理第8章笔记，梳理运行全流程"] },
+  { tasks: ["【GB/T 19001·第9章】9.1监视、测量、分析和评价", "9.1.2顾客满意、9.1.3分析与评价"] },
+  { tasks: ["【GB/T 19001·第9章】9.2内部审核", "9.3管理评审", "理解内审与管理评审的区别与联系"] },
+  { tasks: ["【GB/T 19001·第10章】10.1总则（改进）", "10.2不合格和纠正措施", "理解纠正措施的要求"] },
+  { tasks: ["【GB/T 19001·第10章】10.3持续改进", "整理第9-10章笔记", "回顾GB/T 19001全文，画标准结构图"] },
+  { tasks: ["【GB/T 19001·全文复习】第4章组织环境 + 第5章领导作用 复习", "做相关练习题巩固"] },
+  { tasks: ["【GB/T 19001·全文复习】第6章策划 + 第7章支持 复习", "做相关练习题巩固"] },
+  { tasks: ["【GB/T 19001·全文复习】第8章运行 复习（重点章节）", "做相关练习题巩固"] },
+  { tasks: ["【GB/T 19001·全文复习】第9章绩效评价 + 第10章改进 复习", "做相关练习题巩固"] },
+  { tasks: ["【GB/T 19001·全文复习】GB/T 19001标准条款自测", "对照标准原文逐条检查理解程度"] },
+  { tasks: ["【GB/T 19004】了解GB/T 19004的结构、适用范围", "理解GB/T 19004与GB/T 19000、GB/T 19001的关系"] },
+  { tasks: ["【规范性文件（一）】了解GB/T 19022 测量管理体系", "了解GB/T 19024 质量管理财务和经济效益指南"] },
+  { tasks: ["【规范性文件（二）】了解GB/T 19025 能力管理和人员发展指南", "了解GB/Z 19027 统计技术指南"] },
+  { tasks: ["【规范性文件（三）】了解GB/T 19028 人员积极参与指南", "了解GB/T 19015 质量计划指南"] },
+  { tasks: ["【规范性文件（四）】了解GB/T 19016 项目质量管理指南", "了解GB/T 19017 技术状态管理指南", "整理规范性文件清单"] },
+  { tasks: ["【质量管理方法与工具·总论】了解内涵与作用", "了解发展历程与应用现状", "了解分类与选择、常用应用软件"] },
+  { tasks: ["【统计理论与基础（一）】质量特性数据的分类及特征", "典型的概率分布（正态分布等）", "掌握统计量与抽样分布"] },
+  { tasks: ["【统计理论与基础（二）】基础统计方法", "完成统计基础练习题", "理解统计技术在质量管理中的应用"] },
+  { tasks: ["【质量管理基础方法与工具】质量调查的基础方法与工具", "质量数据资料分析的基础工具（七种工具）"] },
+  { tasks: ["【质量管理基础方法与工具】质量非数据资料分析的基础工具", "理解基础工具的应用场景"] },
+  { tasks: ["【质量设计方法与工具】任务分解法", "产品质量先期策划（APQP）", "质量功能展开（QFD）"] },
+  { tasks: ["【质量设计方法与工具】实验设计（DOE）", "可靠性设计", "理解质量设计方法的基本概念"] },
+  { tasks: ["【质量评价方法与工具】符合性评价模型", "成熟度的典型评价方法", "服务质量分析与评价的典型方法"] },
+  { tasks: ["【质量评价方法与工具】质量经济性评价方法", "掌握：顾客满意测评（重点）", "完成顾客满意测评相关练习"] },
+  { tasks: ["【质量改进方法与工具】系统性的质量改进方法与工具", "结构化的质量改进方法与工具（六西格玛等）"] },
+  { tasks: ["【质量改进方法与工具】质量改进的推广工具", "理解质量改进方法的应用"] },
+  { tasks: ["【风险管理基础】了解GB/T 24353《风险管理 指南》基本内容", "理解风险管理在QMS中的应用"] },
+  { tasks: ["【自我评价基础】了解GB/T 19004附录A 自我评价方法", "了解GB/T 19024附录A"] },
+  { tasks: ["【自我评价基础】了解GB/T 19580《卓越绩效评价准则》中自我评价方法", "整理自我评价知识"] },
+  { tasks: ["【法律法规（一）】《民法典》第三编 合同 相关质量管理要求", "理解合同与质量管理体系的关系"] },
+  { tasks: ["【法律法规（二）】《消费者权益保护法》相关质量管理要求", "《产品质量法》相关质量管理要求"] },
+  { tasks: ["【法律法规（三）】《行政许可法》及实施条例", "《工业产品生产许可证管理条例》"] },
+  { tasks: ["【法律法规（四）】《质量管理体系认证规则》", "了解CCAA注册与管理要求"] },
+  { tasks: ["【质量管理体系基础·总复习】GB/T 19000术语全面回顾", "GB/T 19001标准条款全面回顾"] },
+  { tasks: ["【质量管理体系基础·总复习】质量管理方法与工具全面回顾", "规范性文件与法律法规全面回顾"] },
+  { tasks: ["【质量管理体系基础·总复习】模拟测试（一）：单选题30题 + 多选题10题", "模拟测试（一）：判断题10题"] },
+  { tasks: ["【质量管理体系基础·总复习】模拟测试（一）：问答题2题 + 案例题4题", "分析模拟测试错题"] },
+  { tasks: ["【质量管理体系基础·总复习】模拟测试（二）：单选题30题 + 多选题10题", "模拟测试（二）：判断题10题"] },
+  { tasks: ["【质量管理体系基础·总复习】模拟测试（二）：问答题2题 + 案例题4题", "分析模拟测试错题，针对性强化"] },
+  { tasks: ["【质量管理体系基础·总复习】高频考点最终回顾", "错题本回顾", "调整状态，准备进入刷题阶段"] },
+];
+
+// 阶段4：科二刷题训练（约15天）
+const phase4 = [
+  { tasks: ["【科二刷题·Day1】GB/T 19001标准条款单选题专项（50题）", "整理错题，标注标准条款出处"] },
+  { tasks: ["【科二刷题·Day2】GB/T 19000术语单选题专项（40题）", "术语多选题专项（30题）"] },
+  { tasks: ["【科二刷题·Day3】质量管理方法与工具相关题目专项", "统计技术相关题目专项"] },
+  { tasks: ["【科二刷题·Day4】判断题专项训练（40题）", "法律法规相关题目专项"] },
+  { tasks: ["【科二刷题·Day5】案例题专项训练（一）：审核场景案例分析", "掌握案例题答题思路与模板"] },
+  { tasks: ["【科二刷题·Day6】案例题专项训练（二）：不合格项判断", "理解GB/T 19001条款在案例中的应用"] },
+  { tasks: ["【科二刷题·Day7】案例题专项训练（三）：纠正措施分析", "案例题综合练习"] },
+  { tasks: ["【科二刷题·Day8】问答题专项训练（一）：标准条款理解类", "问答题答题模板练习"] },
+  { tasks: ["【科二刷题·Day9】问答题专项训练（二）：质量管理原则应用类", "问答题综合练习"] },
+  { tasks: ["【科二刷题·Day10】全真模拟卷一（100分完整卷，2小时计时）", "对答案，分析得分情况"] },
+  { tasks: ["【科二刷题·Day11】全真模拟卷二（100分完整卷，2小时计时）", "对答案，分析得分情况"] },
+  { tasks: ["【科二刷题·Day12】全真模拟卷三（100分完整卷，2小时计时）", "对答案，分析得分情况"] },
+  { tasks: ["【科二刷题·Day13】错题本全面回顾（标准条款类）", "错题本全面回顾（方法工具类）"] },
+  { tasks: ["【科二刷题·Day14】错题本全面回顾（法律法规类）", "错题本全面回顾（案例问答类）"] },
+  { tasks: ["【科二刷题·Day15】科二薄弱知识点最终强化", "质量管理体系基础阶段总结"] },
+];
+
+// 阶段5：综合冲刺（剩余天数到考试前）
+const phase5 = [
+  { tasks: ["【综合冲刺·Day1】认证通用基础 全科知识框架回顾", "质量管理体系基础 全科知识框架回顾"] },
+  { tasks: ["【综合冲刺·Day2】两科法律法规综合对比复习", "认证认可条例 + 质量管理体系认证规则 重点复习"] },
+  { tasks: ["【综合冲刺·Day3】认证通用基础 全真模拟卷三", "计时完成，分析得分"] },
+  { tasks: ["【综合冲刺·Day4】质量管理体系基础 全真模拟卷四", "计时完成，分析得分"] },
+  { tasks: ["【综合冲刺·Day5】认证通用基础 错题本最终回顾", "质量管理体系基础 错题本最终回顾"] },
+  { tasks: ["【综合冲刺·Day6】GB/T 19001标准条款 最终背诵", "GB/T 19000核心术语 最终记忆"] },
+  { tasks: ["【综合冲刺·Day7】合格评定功能法 + 审核流程 最终复习", "认证类型 + 认证机构要求 最终复习"] },
+  { tasks: ["【综合冲刺·Day8】认证通用基础 高频考点速记", "质量管理体系基础 高频考点速记"] },
+  { tasks: ["【综合冲刺·Day9】两科 案例分析题 终极训练", "掌握答题技巧与时间分配"] },
+  { tasks: ["【综合冲刺·Day10】两科 问答题 终极训练", "掌握答题模板"] },
+  { tasks: ["【综合冲刺·Day11】认证通用基础 终极模拟（100分完整卷）", "质量管理体系基础 终极模拟（100分完整卷）"] },
+  { tasks: ["【综合冲刺·Day12】模拟卷分析，查漏补缺", "薄弱环节最终突破"] },
+  { tasks: ["【综合冲刺·Day13】全部错题本 最后一遍回顾", "考试注意事项整理"] },
+  { tasks: ["【综合冲刺·Day14】放松复习，浏览知识框架图", "准备考试用品，调整心态"] },
+  { tasks: ["【综合冲刺·考前】轻松回顾重点", "相信自己，迎接考试！🌸"] },
+];
+
+// 组装所有阶段
+const phases = [
+  { id: 1, name: "认证通用基础", days: phase1, flower: "🌷" },
+  { id: 2, name: "科一刷题训练", days: phase2, flower: "🌻" },
+  { id: 3, name: "质量管理体系基础", days: phase3, flower: "🌼" },
+  { id: 4, name: "科二刷题训练", days: phase4, flower: "🌹" },
+  { id: 5, name: "综合冲刺", days: phase5, flower: "🌸" },
+];
+
+// 生成完整日期计划
+const allDays = [];
+let dayCounter = 0;
+phases.forEach(phase => {
+  phase.days.forEach(dayData => {
+    const date = addDays(startDate, dayCounter);
+    allDays.push({
+      dayNum: dayCounter + 1,
+      date: date,
+      dateStr: formatDate(date),
+      weekday: getWeekday(date),
+      phase: phase.id,
+      phaseName: phase.name,
+      flower: phase.flower,
+      tasks: dayData.tasks.map((t, i) => ({ id: `d${dayCounter}_t${i}`, text: t, done: false }))
+    });
+    dayCounter++;
+  });
+});
+
+// ====== 状态管理 ======
+const STORAGE_KEY = 'xiaosha_daydayup_v1';
+
+function loadState() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const state = JSON.parse(saved);
+      allDays.forEach(day => {
+        const savedDay = state[day.dateStr];
+        if (savedDay && savedDay.tasks) {
+          day.tasks.forEach((task, i) => {
+            if (savedDay.tasks[i] !== undefined) {
+              task.done = savedDay.tasks[i].done;
+            }
+          });
+          // 加载自定义任务
+          if (savedDay.customTasks) {
+            day.tasks = day.tasks.concat(savedDay.customTasks);
+          }
+        }
+      });
+    }
+  } catch(e) { console.error('加载状态失败', e); }
+}
+
+function saveState() {
+  const state = {};
+  allDays.forEach(day => {
+    state[day.dateStr] = {
+      tasks: day.tasks.map(t => ({ text: t.text, done: t.done })),
+      customTasks: day.tasks.filter(t => t.custom)
+    };
+  });
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+// ====== 渲染 ======
+let currentFilter = 'all';
+
+function renderDays() {
+  const container = document.getElementById('day-list');
+  const todayStr = formatDate(new Date());
+
+  let filteredDays = allDays;
+  if (currentFilter !== 'all') {
+    filteredDays = allDays.filter(d => d.phase === parseInt(currentFilter));
+  }
+
+  container.innerHTML = filteredDays.map(day => {
+    const doneCount = day.tasks.filter(t => t.done).length;
+    const totalCount = day.tasks.length;
+    const allDone = totalCount > 0 && doneCount === totalCount;
+    const isToday = day.dateStr === todayStr;
+
+    return `
+      <div class="day-card phase-${day.phase} ${allDone ? 'all-done' : ''} ${isToday ? 'today' : ''}" data-date="${day.dateStr}">
+        <div class="day-header" onclick="toggleDay('${day.dateStr}')">
+          <div class="day-header-left">
+            <span class="day-num">${day.dayNum}</span>
+            <span class="day-date">${day.dateStr} ${day.weekday}</span>
+            <span class="day-phase-tag">${day.phaseName}</span>
+          </div>
+          <div class="day-progress">
+            ${allDone ? day.flower : ''} ${doneCount}/${totalCount}
+            <span class="day-toggle">▶</span>
+          </div>
+        </div>
+        <div class="day-tasks" id="tasks-${day.dateStr}">
+          ${day.tasks.map(task => `
+            <div class="task-item ${task.done ? 'done' : ''}" data-task-id="${task.id}">
+              <div class="task-checkbox" onclick="toggleTask('${day.dateStr}', '${task.id}')"></div>
+              <div class="task-text">${task.text}</div>
+              ${task.custom ? `<button class="task-delete" onclick="deleteTask('${day.dateStr}', '${task.id}')" title="删除">✕</button>` : ''}
+            </div>
+          `).join('')}
+          <button class="add-task-btn" onclick="showAddTask('${day.dateStr}')">＋ 添加任务</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  // 自动展开今天
+  const todayCard = container.querySelector('.day-card.today');
+  if (todayCard) {
+    todayCard.classList.add('expanded');
+  }
+}
+
+function toggleDay(dateStr) {
+  const card = document.querySelector(`.day-card[data-date="${dateStr}"]`);
+  if (card) card.classList.toggle('expanded');
+}
+
+function toggleTask(dateStr, taskId) {
+  const day = allDays.find(d => d.dateStr === dateStr);
+  if (!day) return;
+  const task = day.tasks.find(t => t.id === taskId);
+  if (!task) return;
+
+  task.done = !task.done;
+  saveState();
+  renderDays();
+  updateStats();
+
+  // 检查是否全部完成
+  const allDone = day.tasks.every(t => t.done);
+  if (allDone && task.done) {
+    showCelebration(day);
+  }
+}
+
+function showAddTask(dateStr) {
+  const container = document.getElementById(`tasks-${dateStr}`);
+  const existing = container.querySelector('.add-task-input');
+  if (existing) return;
+
+  const btn = container.querySelector('.add-task-btn');
+  btn.style.display = 'none';
+
+  const div = document.createElement('div');
+  div.innerHTML = `
+    <input type="text" class="add-task-input" placeholder="输入新任务内容..." id="input-${dateStr}">
+    <div class="add-task-actions">
+      <button class="btn-confirm" onclick="confirmAddTask('${dateStr}')">确认</button>
+      <button class="btn-cancel" onclick="cancelAddTask('${dateStr}')">取消</button>
+    </div>
+  `;
+  container.appendChild(div);
+  document.getElementById(`input-${dateStr}`).focus();
+}
+
+function confirmAddTask(dateStr) {
+  const input = document.getElementById(`input-${dateStr}`);
+  const text = input.value.trim();
+  if (!text) return;
+
+  const day = allDays.find(d => d.dateStr === dateStr);
+  if (!day) return;
+
+  const newId = `custom_${Date.now()}`;
+  day.tasks.push({ id: newId, text: text, done: false, custom: true });
+  saveState();
+  renderDays();
+  updateStats();
+
+  // 保持展开
+  const card = document.querySelector(`.day-card[data-date="${dateStr}"]`);
+  if (card) card.classList.add('expanded');
+}
+
+function cancelAddTask(dateStr) {
+  renderDays();
+  const card = document.querySelector(`.day-card[data-date="${dateStr}"]`);
+  if (card) card.classList.add('expanded');
+}
+
+function deleteTask(dateStr, taskId) {
+  const day = allDays.find(d => d.dateStr === dateStr);
+  if (!day) return;
+  day.tasks = day.tasks.filter(t => t.id !== taskId);
+  saveState();
+  renderDays();
+  updateStats();
+
+  const card = document.querySelector(`.day-card[data-date="${dateStr}"]`);
+  if (card) card.classList.add('expanded');
+}
+
+// ====== 统计与花园 ======
+function updateStats() {
+  let totalTasks = 0;
+  let doneTasks = 0;
+  let flowers = 0;
+
+  allDays.forEach(day => {
+    totalTasks += day.tasks.length;
+    const doneCount = day.tasks.filter(t => t.done).length;
+    doneTasks += doneCount;
+    if (day.tasks.length > 0 && doneCount === day.tasks.length) {
+      flowers++;
+    }
+  });
+
+  // 计算已过天数
+  const today = new Date();
+  const todayStr = formatDate(today);
+  const passedDays = allDays.filter(d => d.dateStr <= todayStr).length;
+
+  document.getElementById('stat-total').textContent = totalTasks;
+  document.getElementById('stat-done').textContent = doneTasks;
+  document.getElementById('stat-flowers').textContent = flowers;
+  document.getElementById('stat-days').textContent = passedDays;
+
+  // 总体进度
+  const pct = totalTasks > 0 ? Math.round(doneTasks / totalTasks * 100) : 0;
+  document.getElementById('overall-pct').textContent = pct + '%';
+  document.getElementById('overall-bar').style.width = pct + '%';
+
+  // 阶段进度
+  const phaseList = document.getElementById('phase-progress-list');
+  const colors = ['var(--mint)', 'var(--sun)', 'var(--sky)', 'var(--flower-orange)', 'var(--leaf)'];
+  phaseList.innerHTML = phases.map(phase => {
+    const phaseDays = allDays.filter(d => d.phase === phase.id);
+    let pTotal = 0, pDone = 0;
+    phaseDays.forEach(day => {
+      pTotal += day.tasks.length;
+      pDone += day.tasks.filter(t => t.done).length;
+    });
+    const pPct = pTotal > 0 ? Math.round(pDone / pTotal * 100) : 0;
+    return `
+      <div class="phase-progress-item">
+        <div class="pp-header">
+          <span>${phase.flower} ${phase.name}</span>
+          <span>${pDone}/${pTotal} (${pPct}%)</span>
+        </div>
+        <div class="pp-bar">
+          <div class="pp-fill" style="width:${pPct}%; background:${colors[phase.id - 1]}"></div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  // 花园
+  renderGarden(flowers);
+
+  // 花园标签上的badge
+  const gardenBadge = document.getElementById('garden-badge');
+  if (flowers > 0) {
+    gardenBadge.textContent = flowers;
+    gardenBadge.style.display = 'block';
+  } else {
+    gardenBadge.style.display = 'none';
+  }
+}
+
+function renderGarden(totalFlowers) {
+  const grid = document.getElementById('garden-grid');
+  const flowers = [];
+
+  allDays.forEach(day => {
+    const doneCount = day.tasks.filter(t => t.done).length;
+    if (day.tasks.length > 0 && doneCount === day.tasks.length) {
+      flowers.push(day.flower);
+    }
+  });
+
+  // 空位填充
+  const displaySlots = 40;
+  const emptySlots = Math.max(0, displaySlots - flowers.length);
+  for (let i = 0; i < emptySlots; i++) {
+    flowers.push('');
+  }
+
+  grid.innerHTML = flowers.slice(0, displaySlots).map(f =>
+    `<div class="flower-slot ${f ? 'has-flower' : ''}">${f || '·'}</div>`
+  ).join('');
+
+  document.getElementById('flower-count').textContent = totalFlowers;
+}
+
+// ====== 庆祝弹窗 ======
+function showCelebration(day) {
+  const overlay = document.getElementById('overlay');
+  const celeb = document.getElementById('celebration');
+  document.getElementById('celebration-flower').textContent = day.flower;
+  document.getElementById('celebration-text').textContent = `第${day.dayNum}天全部完成！`;
+  document.getElementById('celebration-sub').textContent = `${day.phaseName} · 种下一朵${day.flower}`;
+
+  overlay.classList.add('show');
+  celeb.classList.add('show');
+
+  setTimeout(() => {
+    overlay.classList.remove('show');
+    celeb.classList.remove('show');
+  }, 2500);
+}
+
+document.getElementById('overlay').addEventListener('click', () => {
+  document.getElementById('overlay').classList.remove('show');
+  document.getElementById('celebration').classList.remove('show');
+});
+
+// ====== 阶段筛选 ======
+document.querySelectorAll('.phase-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.phase-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    currentFilter = tab.dataset.phase;
+    renderDays();
+  });
+});
+
+// ====== 版块切换 ======
+document.querySelectorAll('.sidebar-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.sidebar-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelectorAll('.section-content').forEach(c => c.classList.remove('active'));
+    const section = tab.dataset.section;
+    document.getElementById('section-' + section).classList.add('active');
+    // 切换到学习计划时重新渲染确保今日展开
+    if (section === 'plan') {
+      const todayCard = document.querySelector('.day-card.today');
+      if (todayCard) todayCard.classList.add('expanded');
+    }
+    // 切换到花园或进度时刷新数据
+    if (section === 'garden' || section === 'progress') {
+      updateStats();
+    }
+  });
+});
+
+// ====== 滚动到今天 ======
+document.getElementById('scroll-today-btn').addEventListener('click', () => {
+  const todayCard = document.querySelector('.day-card.today');
+  if (todayCard) {
+    todayCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    todayCard.classList.add('expanded');
+  } else {
+    // 如果今天不在筛选范围内，切换到全部
+    document.querySelectorAll('.phase-tab').forEach(t => t.classList.remove('active'));
+    document.querySelector('.phase-tab[data-phase="all"]').classList.add('active');
+    currentFilter = 'all';
+    renderDays();
+    setTimeout(() => {
+      const card = document.querySelector('.day-card.today');
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.add('expanded');
+      }
+    }, 100);
+  }
+});
+
+// ====== 初始化 ======
+loadState();
+renderDays();
+updateStats();
+</script>
+
+</body>
+</html>
